@@ -89,7 +89,10 @@ export const CHAPTERS: Chapter[] = BOOK_ONE_TITLES.map((title, index) => {
    15: ['/assets/audio/libro-1/capitulo-15-el-baile-de-los-nombres-verdaderos.mp3'],
    16: ['/assets/audio/libro-1/capitulo-16-la-escuela-de-los-cazadores-de-nombres.mp3'],
    17: ['/assets/audio/libro-1/capitulo-17-la-tinta-de-las-memorias.mp3'],
-   18: ['/assets/audio/libro-1/capitulo-18-la-puerta-del-mictlan.mp3'],
+   18: [
+      '/assets/audio/libro-1/capitulo-18-la-puerta-del-mictlan.mp3',
+      '/assets/audio/libro-1/capitulo-18-la-puerta-del-mictlan-parte-2.mp3',
+   ],
    19: ['/assets/audio/libro-1/capitulo-19-la-sombra-y-la-savia.mp3'],
    20: ['/assets/audio/libro-1/capitulo-20-el-canto-de-las-raices.mp3'],
    21: ['/assets/audio/libro-1/capitulo-21-el-lamento-del-ahuehuete.mp3'],
@@ -105,7 +108,10 @@ export const CHAPTERS: Chapter[] = BOOK_ONE_TITLES.map((title, index) => {
   '/assets/audio/libro-1/capitulo-29-la-busqueda-del-primer-xolo-parte-2.mp3',
 ], 
    30: ['/assets/audio/libro-1/capitulo-30-las-dos-mitades-del-cabello.mp3'],
-   31: ['/assets/audio/libro-1/capitulo-31-la-cueva-de-los-suspiros-plateados.mp3'],
+   31: [
+      '/assets/audio/libro-1/capitulo-31-la-cueva-de-los-suspiros-plateados.mp3',
+      '/assets/audio/libro-1/capitulo-31-la-cueva-de-los-suspiros-plateados-parte-2.mp3',
+   ],
    32: [
   '/assets/audio/libro-1/capitulo-32-la-flor-de-la-memoria.mp3',
   '/assets/audio/libro-1/capitulo-32-la-flor-de-la-memoria-parte-2.mp3',
