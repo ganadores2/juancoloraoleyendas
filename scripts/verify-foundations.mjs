@@ -371,7 +371,7 @@ for (let number = 2; number <= 33; number++) {
   const entry = chapterMp3Entries.get(number) ?? ''
   const routes = [...entry.matchAll(/['"](\/assets\/audio\/libro-1\/[^'"]+\.mp3)['"]/g)]
     .map(([, route]) => route)
-  const expectedParts = [4, 29, 32].includes(number) ? 2 : 1
+  const expectedParts = [4, 18, 29, 31, 32].includes(number) ? 2 : 1
 
   assert.equal(new Set(routes).size, expectedParts,
     `El capítulo ${number} debe declarar ${expectedParts} MP3 distintos`)
